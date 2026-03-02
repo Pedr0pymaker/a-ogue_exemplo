@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açougue Bom Corte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Açougue Bom Corte</h1>
+    <nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Carnes frescas todos os dias</h2>
+    <p>Qualidade garantida para seu churrasco</p>
+    <button onclick="scrollParaProdutos()">Ver Produtos</button>
+</section>
+
+<section id="produtos" class="cardapio">
+    <h2>Nossos Produtos</h2>
+
+    <div class="produtos-grid">
+
+        <div class="produto">
+            <img src="img/picanha.jpg" alt="Picanha">
+            <h3>Picanha</h3>
+            <p>Corte nobre para churrasco</p>
+            <span>R$ 79,90 / kg</span>
+            <button onclick="adicionarCarrinho('Picanha',79.9,this)">Adicionar</button>
+        </div>
+
+        <div class="produto">
+            <img src="img/alcatra.jpg" alt="Alcatra">
+            <h3>Alcatra</h3>
+            <p>Macia e suculenta</p>
+            <span>R$ 49,90 / kg</span>
+            <button onclick="adicionarCarrinho('Alcatra',49.9,this)">Adicionar</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1558030006-450675393462" alt="Costela">
+            <h3>Costela Bovina</h3>
+            <p>Ideal para assados longos</p>
+            <span>R$ 34,90 / kg</span>
+            <button onclick="adicionarCarrinho('Costela',34.9,this)">Adicionar</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="carrinho">
+    <h2>🛒 Seu Pedido</h2>
+    <ul id="listaCarrinho"></ul>
+    <p id="total">Total: R$ 0,00</p>
+</section>
+
+<footer id="contato">
+    <p>📍 Rua Principal, 456 - Centro</p>
+    <p>📞 (69) 99999-9999</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
